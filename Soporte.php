@@ -26,5 +26,10 @@ class Soporte {
         echo "<br>Número: ". $this->numero;
         echo "<br>Precio: ". $this->precio . " €";
     }
+
+    public function getNumero() {
+        return $this->numero;
+    }
+
 }
 ?>
