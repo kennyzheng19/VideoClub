@@ -20,7 +20,7 @@
             parent::muestraResumen();
 
             echo "<br>Idiomas: " . $this->idiomas;
-        echo "<br>Formato de pantalla: " . $this->formatoPantalla;
+            echo "<br>Formato de pantalla: " . $this->formatoPantalla;
         }
     }
 
